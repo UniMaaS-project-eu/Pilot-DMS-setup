@@ -1,0 +1,6 @@
+[submodule "central-kg"]
+	path = central-kg
+	url = https://github.com/UniMaaS-project-eu/central-kg.git
+[submodule "ed-node"]
+	path = ed-node
+	url = https://github.com/UniMaaS-project-eu/ed-node.git
