@@ -4,3 +4,6 @@
 [submodule "ed-node"]
 	path = ed-node
 	url = https://github.com/UniMaaS-project-eu/ed-node.git
+[submodule "DMS-Participants-per-Pilot"]
+	path = DMS-Participants-per-Pilot
+	url = https://github.com/UniMaaS-project-eu/DMS-Participants-per-Pilot.git
